@@ -30,11 +30,28 @@ HEADERS = {
 def clean_player_name(raw_name):
     text = str(raw_name).strip()
     text = re.sub(r"\s*View Bio.*$", "", text, flags=re.IGNORECASE).strip()
+    text = re.sub(r"\s+", " ", text)
+    # Strip leading jersey numbers if present (e.g. "14 Johnson, Ethan 14 Ethan Johnson")
+    text = re.sub(r"^#?\d+\s+", "", text)
+    # Sidearm often concatenates "Last, First First Last" (or with jersey number in between)
     if "," in text:
-        parts = [p.strip() for p in text.split(",", 1)]
-        if len(parts) == 2 and parts[1]:
-            text = f"{parts[1]} {parts[0]}"
-    return re.sub(r"\s+", " ", text)
+        last_part, rest = [p.strip() for p in text.split(",", 1)]
+        rest_tokens = rest.split()
+        # Keep only the first name token(s) before the repeated First Last appears
+        clean_tokens = []
+        for tok in rest_tokens:
+            if tok == last_part or tok.isdigit():
+                break
+            clean_tokens.append(tok)
+        first_part = " ".join(clean_tokens).strip()
+        if first_part:
+            return f"{first_part} {last_part}"
+    # Fallback if exact half-string duplication occurs without a comma
+    words = text.split()
+    half = len(words) // 2
+    if len(words) >= 2 and len(words) % 2 == 0 and words[:half] == words[half:]:
+        return " ".join(words[:half])
+    return text
 
 
 def parse_team_stats(team_name, url):
