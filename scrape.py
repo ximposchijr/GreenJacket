@@ -31,22 +31,17 @@ def clean_player_name(raw_name):
     text = str(raw_name).strip()
     text = re.sub(r"\s*View Bio.*$", "", text, flags=re.IGNORECASE).strip()
     text = re.sub(r"\s+", " ", text)
-    # Strip leading jersey numbers if present (e.g. "14 Johnson, Ethan 14 Ethan Johnson")
     text = re.sub(r"^#?\d+\s+", "", text)
-    # Sidearm often concatenates "Last, First First Last" (or with jersey number in between)
+
+    # Sidearm outputs "McCue, Miles McCue, Miles" or "McCue, Miles Miles McCue"
     if "," in text:
         last_part, rest = [p.strip() for p in text.split(",", 1)]
-        rest_tokens = rest.split()
-        # Keep only the first name token(s) before the repeated First Last appears
-        clean_tokens = []
-        for tok in rest_tokens:
-            if tok == last_part or tok.isdigit():
-                break
-            clean_tokens.append(tok)
-        first_part = " ".join(clean_tokens).strip()
+        # Take only the portion before the repeated last name appears again
+        first_part = re.split(r"\b" + re.escape(last_part) + r"\b", rest)[0].strip(" ,")
+        first_part = re.sub(r"^#?\d+\s+", "", first_part).strip()
         if first_part:
             return f"{first_part} {last_part}"
-    # Fallback if exact half-string duplication occurs without a comma
+
     words = text.split()
     half = len(words) // 2
     if len(words) >= 2 and len(words) % 2 == 0 and words[:half] == words[half:]:

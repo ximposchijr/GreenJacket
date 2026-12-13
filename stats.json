@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13 01:18 UTC",
+  "updated_at": "2026-12-13 01:19 UTC",
   "ncha_total": 281,
   "players": [
     {
       "rank": 1,
-      "name": "Miles McCue, Miles McCue",
+      "name": "Miles McCue",
       "gp": 13,
       "g": 2,
       "a": 1,
@@ -17,7 +17,7 @@
     },
     {
       "rank": 2,
-      "name": "Roman Cherniak, Roman Cherniak",
+      "name": "Roman Cherniak",
       "gp": 11,
       "g": 2,
       "a": 3,
@@ -30,7 +30,7 @@
     },
     {
       "rank": 3,
-      "name": "Mason Johnson, Mason Johnson",
+      "name": "Mason Johnson",
       "gp": 13,
       "g": 3,
       "a": 3,
@@ -43,7 +43,7 @@
     },
     {
       "rank": 4,
-      "name": "Ethan Johnson, Ethan Johnson",
+      "name": "Ethan Johnson",
       "gp": 11,
       "g": 4,
       "a": 3,
@@ -56,7 +56,7 @@
     },
     {
       "rank": 5,
-      "name": "Jacob Jakusz, Jacob Jakusz",
+      "name": "Jacob Jakusz",
       "gp": 13,
       "g": 0,
       "a": 1,
@@ -69,7 +69,7 @@
     },
     {
       "rank": 6,
-      "name": "Alexey Trischuk, Alexey Trischuk",
+      "name": "Alexey Trischuk",
       "gp": 11,
       "g": 1,
       "a": 1,
@@ -95,7 +95,7 @@
     },
     {
       "rank": 8,
-      "name": "Ethan Beaumont, Ethan Beaumont",
+      "name": "Ethan Beaumont",
       "gp": 10,
       "g": 0,
       "a": 0,
@@ -134,7 +134,7 @@
     },
     {
       "rank": 11,
-      "name": "Michael Valdez, Michael Valdez",
+      "name": "Michael Valdez",
       "gp": 7,
       "g": 0,
       "a": 0,
@@ -147,7 +147,7 @@
     },
     {
       "rank": 12,
-      "name": "Cade Dewolf, Cade Dewolf",
+      "name": "Cade Dewolf",
       "gp": 4,
       "g": 0,
       "a": 0,
@@ -160,7 +160,7 @@
     },
     {
       "rank": 13,
-      "name": "Hunter Bill, Hunter Bill",
+      "name": "Hunter Bill",
       "gp": 11,
       "g": 2,
       "a": 1,
@@ -173,7 +173,7 @@
     },
     {
       "rank": 14,
-      "name": "Carter Cloutier, Carter Cloutier",
+      "name": "Carter Cloutier",
       "gp": 2,
       "g": 0,
       "a": 0,
@@ -186,7 +186,7 @@
     },
     {
       "rank": 15,
-      "name": "Kenny Sutton, Kenny Sutton",
+      "name": "Kenny Sutton",
       "gp": 11,
       "g": 1,
       "a": 0,
@@ -199,7 +199,7 @@
     },
     {
       "rank": 16,
-      "name": "Logan Schwartzhoff, Logan Schwartzhoff",
+      "name": "Logan Schwartzhoff",
       "gp": 8,
       "g": 0,
       "a": 0,
@@ -212,7 +212,7 @@
     },
     {
       "rank": 17,
-      "name": "Ethan Look, Ethan Look",
+      "name": "Ethan Look",
       "gp": 4,
       "g": 0,
       "a": 2,
@@ -225,7 +225,7 @@
     },
     {
       "rank": 18,
-      "name": "Cody Brekke, Cody Brekke",
+      "name": "Cody Brekke",
       "gp": 13,
       "g": 0,
       "a": 1,
@@ -251,7 +251,7 @@
     },
     {
       "rank": 20,
-      "name": "Jackson Murphy, Jackson Murphy",
+      "name": "Jackson Murphy",
       "gp": 10,
       "g": 1,
       "a": 1,
@@ -277,7 +277,7 @@
     },
     {
       "rank": 22,
-      "name": "Ben Winkelmann, Ben Winkelmann",
+      "name": "Ben Winkelmann",
       "gp": 9,
       "g": 0,
       "a": 4,
@@ -290,7 +290,7 @@
     },
     {
       "rank": 23,
-      "name": "Jex Sheffield, Jex Sheffield",
+      "name": "Jex Sheffield",
       "gp": 9,
       "g": 1,
       "a": 2,
@@ -303,7 +303,7 @@
     },
     {
       "rank": 24,
-      "name": "PJ Noonan, PJ Noonan",
+      "name": "PJ Noonan",
       "gp": 7,
       "g": 0,
       "a": 4,
@@ -316,7 +316,7 @@
     },
     {
       "rank": 25,
-      "name": "Collin Lemanski, Collin Lemanski",
+      "name": "Collin Lemanski",
       "gp": 6,
       "g": 0,
       "a": 0,
@@ -329,7 +329,7 @@
     },
     {
       "rank": 26,
-      "name": "Nolan Mahaffey, Nolan Mahaffey",
+      "name": "Nolan Mahaffey",
       "gp": 6,
       "g": 0,
       "a": 0,
@@ -342,7 +342,7 @@
     },
     {
       "rank": 27,
-      "name": "Josh Danis, Josh Danis",
+      "name": "Josh Danis",
       "gp": 5,
       "g": 0,
       "a": 1,
@@ -355,7 +355,7 @@
     },
     {
       "rank": 28,
-      "name": "Hayden Johnson, Hayden Johnson",
+      "name": "Hayden Johnson",
       "gp": 11,
       "g": 2,
       "a": 0,
@@ -368,7 +368,7 @@
     },
     {
       "rank": 29,
-      "name": "Luke Robertson, Luke Robertson",
+      "name": "Luke Robertson",
       "gp": 5,
       "g": 0,
       "a": 1,
@@ -381,7 +381,7 @@
     },
     {
       "rank": 30,
-      "name": "Adam Brzezicki, Adam Brzezicki",
+      "name": "Adam Brzezicki",
       "gp": 8,
       "g": 2,
       "a": 2,
