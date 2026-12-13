@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LU Vikings — Green Jacket Leaderboard</title>
+  <title>Lawrence Vikings — Green Jacket Leaderboard</title>
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -57,8 +57,11 @@
 <body>
   <div class="container">
     <header>
-      <h1>LU Hockey Green Jacket Standings</h1>
-      <p class="subtitle">2026–27 Season </p>
+      <h1>🧥 Lawrence Hockey Green Jacket Standings</h1>
+      <p class="subtitle">2026–27 Season • Lowest +/- Leads • Official NCHA Stats</p>
+      {% if updated_at %}
+      <p class="subtitle" style="font-size: 0.85rem;">Last Updated: {{ updated_at }}</p>
+      {% endif %}
     </header>
 
     {% if leader %}
