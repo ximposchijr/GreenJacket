@@ -1,0 +1,265 @@
+{
+  "updated_at": "2026-12-13 00:48 UTC",
+  "players": [
+    {
+      "rank": 1,
+      "name": "Miles McCue (F)",
+      "gp": 12,
+      "g": 2,
+      "a": 1,
+      "tp": 3,
+      "pim": 4,
+      "plus_minus": -10
+    },
+    {
+      "rank": 2,
+      "name": "Roman Cherniak (F)",
+      "gp": 10,
+      "g": 2,
+      "a": 3,
+      "tp": 5,
+      "pim": 17,
+      "plus_minus": -10
+    },
+    {
+      "rank": 3,
+      "name": "Mason Johnson (F)",
+      "gp": 12,
+      "g": 3,
+      "a": 3,
+      "tp": 6,
+      "pim": 6,
+      "plus_minus": -7
+    },
+    {
+      "rank": 4,
+      "name": "Jacob Jakusz (D)",
+      "gp": 12,
+      "g": 0,
+      "a": 1,
+      "tp": 1,
+      "pim": 8,
+      "plus_minus": -6
+    },
+    {
+      "rank": 5,
+      "name": "Alexey Trischuk (D)",
+      "gp": 10,
+      "g": 1,
+      "a": 1,
+      "tp": 2,
+      "pim": 8,
+      "plus_minus": -6
+    },
+    {
+      "rank": 6,
+      "name": "Lucas Rauner (D)",
+      "gp": 11,
+      "g": 0,
+      "a": 2,
+      "tp": 2,
+      "pim": 0,
+      "plus_minus": -5
+    },
+    {
+      "rank": 7,
+      "name": "Ethan Johnson (F)",
+      "gp": 10,
+      "g": 4,
+      "a": 3,
+      "tp": 7,
+      "pim": 2,
+      "plus_minus": -5
+    },
+    {
+      "rank": 8,
+      "name": "Ethan Beaumont (F)",
+      "gp": 9,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 6,
+      "plus_minus": -5
+    },
+    {
+      "rank": 9,
+      "name": "Beck Picconatto (D)",
+      "gp": 11,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 0,
+      "plus_minus": -4
+    },
+    {
+      "rank": 10,
+      "name": "Michael Valdez (F)",
+      "gp": 6,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 2,
+      "plus_minus": -4
+    },
+    {
+      "rank": 11,
+      "name": "Cade DeWolf (F)",
+      "gp": 4,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 6,
+      "plus_minus": -4
+    },
+    {
+      "rank": 12,
+      "name": "Ryan Tong (D)",
+      "gp": 12,
+      "g": 0,
+      "a": 1,
+      "tp": 1,
+      "pim": 8,
+      "plus_minus": -3
+    },
+    {
+      "rank": 13,
+      "name": "Hunter Bill (F)",
+      "gp": 11,
+      "g": 2,
+      "a": 1,
+      "tp": 3,
+      "pim": 16,
+      "plus_minus": -3
+    },
+    {
+      "rank": 14,
+      "name": "Carter Cloutier (F)",
+      "gp": 2,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 2,
+      "plus_minus": -2
+    },
+    {
+      "rank": 15,
+      "name": "Cody Brekke (LW)",
+      "gp": 12,
+      "g": 0,
+      "a": 1,
+      "tp": 1,
+      "pim": 2,
+      "plus_minus": -1
+    },
+    {
+      "rank": 16,
+      "name": "Kenny Sutton (D)",
+      "gp": 10,
+      "g": 1,
+      "a": 0,
+      "tp": 1,
+      "pim": 2,
+      "plus_minus": -1
+    },
+    {
+      "rank": 17,
+      "name": "Logan Schwartzhoff (D)",
+      "gp": 8,
+      "g": 0,
+      "a": 0,
+      "tp": 0,
+      "pim": 2,
+      "plus_minus": -1
+    },
+    {
+      "rank": 18,
+      "name": "Ethan Look (F)",
+      "gp": 4,
+      "g": 0,
+      "a": 2,
+      "tp": 2,
+      "pim": 2,
+      "plus_minus": -1
+    },
+    {
+      "rank": 19,
+      "name": "Jackson Murphy (D)",
+      "gp": 10,
+      "g": 1,
+      "a": 1,
+      "tp": 2,
+      "pim": 0,
+      "plus_minus": 0
+    },
+    {
+      "rank": 20,
+      "name": "Benjamin Winkelmann (F)",
+      "gp": 8,
+      "g": 0,
+      "a": 4,
+      "tp": 4,
+      "pim": 4,
+      "plus_minus": 0
+    },
+    {
+      "rank": 21,
+      "name": "Jextinian Sheffield (F)",
+      "gp": 8,
+      "g": 1,
+      "a": 2,
+      "tp": 3,
+      "pim": 4,
+      "plus_minus": 0
+    },
+    {
+      "rank": 22,
+      "name": "Patrick Noonan (C)",
+      "gp": 7,
+      "g": 0,
+      "a": 4,
+      "tp": 4,
+      "pim": 6,
+      "plus_minus": 0
+    },
+    {
+      "rank": 23,
+      "name": "Joshua Danis (F)",
+      "gp": 5,
+      "g": 0,
+      "a": 1,
+      "tp": 1,
+      "pim": 0,
+      "plus_minus": 0
+    },
+    {
+      "rank": 24,
+      "name": "Hayden Johnson (F)",
+      "gp": 10,
+      "g": 2,
+      "a": 0,
+      "tp": 2,
+      "pim": 4,
+      "plus_minus": 1
+    },
+    {
+      "rank": 25,
+      "name": "Luke Robertson (F)",
+      "gp": 5,
+      "g": 0,
+      "a": 1,
+      "tp": 1,
+      "pim": 17,
+      "plus_minus": 1
+    },
+    {
+      "rank": 26,
+      "name": "Adam Brzezicki (F)",
+      "gp": 7,
+      "g": 1,
+      "a": 2,
+      "tp": 3,
+      "pim": 18,
+      "plus_minus": 2
+    }
+  ]
+}
