@@ -1,0 +1,6 @@
+flask
+pandas
+beautifulsoup4
+lxml
+curl_cffi
+gunicorn
