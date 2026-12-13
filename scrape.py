@@ -38,8 +38,21 @@ def clean_player_name(raw_name):
 
 
 def parse_team_stats(team_name, url):
-    resp = requests.get(url, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    candidate_urls = [url]
+    if "/mens-ice-hockey/" in url:
+        candidate_urls.extend([
+            url.replace("/mens-ice-hockey/", "/mhockey/"),
+            url.replace("/mens-ice-hockey/", "/mens-hockey/"),
+        ])
+
+    resp = None
+    for candidate in candidate_urls:
+        r = requests.get(candidate, headers=HEADERS, timeout=20)
+        if r.status_code == 200 and "sorry.ashx" not in r.url:
+            resp = r
+            break
+    if resp is None:
+        r.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
     tables = pd.read_html(StringIO(str(soup)))
 
