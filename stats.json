@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:33 UTC",
+  "updated_at": "2026-12-19 04:36 UTC",
   "ncha_total": 281,
   "players": [
     {
@@ -64,7 +64,7 @@
       "pim": 0,
       "plus_minus": -6,
       "ncha_worst_rank": 17,
-      "ncha_best_rank": 260,
+      "ncha_best_rank": 261,
       "ncha_total": 281
     },
     {
@@ -77,7 +77,7 @@
       "pim": 0,
       "plus_minus": -6,
       "ncha_worst_rank": 17,
-      "ncha_best_rank": 260,
+      "ncha_best_rank": 261,
       "ncha_total": 281
     },
     {
@@ -89,7 +89,7 @@
       "tp": 3,
       "pim": 0,
       "plus_minus": -5,
-      "ncha_worst_rank": 23,
+      "ncha_worst_rank": 22,
       "ncha_best_rank": 254,
       "ncha_total": 281
     },
@@ -102,7 +102,7 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -5,
-      "ncha_worst_rank": 23,
+      "ncha_worst_rank": 22,
       "ncha_best_rank": 254,
       "ncha_total": 281
     },
@@ -181,7 +181,7 @@
       "pim": 0,
       "plus_minus": -2,
       "ncha_worst_rank": 47,
-      "ncha_best_rank": 213,
+      "ncha_best_rank": 215,
       "ncha_total": 281
     },
     {
@@ -193,7 +193,7 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
+      "ncha_worst_rank": 68,
       "ncha_best_rank": 190,
       "ncha_total": 281
     },
@@ -206,7 +206,7 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
+      "ncha_worst_rank": 68,
       "ncha_best_rank": 190,
       "ncha_total": 281
     },
@@ -219,7 +219,7 @@
       "tp": 2,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
+      "ncha_worst_rank": 68,
       "ncha_best_rank": 190,
       "ncha_total": 281
     },
@@ -233,7 +233,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -246,7 +246,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -259,7 +259,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -272,7 +272,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -285,7 +285,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -298,7 +298,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -311,7 +311,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -324,7 +324,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -337,7 +337,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -350,7 +350,7 @@
       "pim": 0,
       "plus_minus": 0,
       "ncha_worst_rank": 93,
-      "ncha_best_rank": 121,
+      "ncha_best_rank": 120,
       "ncha_total": 281
     },
     {
@@ -362,8 +362,8 @@
       "tp": 2,
       "pim": 0,
       "plus_minus": 1,
-      "ncha_worst_rank": 162,
-      "ncha_best_rank": 89,
+      "ncha_worst_rank": 163,
+      "ncha_best_rank": 88,
       "ncha_total": 281
     },
     {
@@ -375,8 +375,8 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": 1,
-      "ncha_worst_rank": 162,
-      "ncha_best_rank": 89,
+      "ncha_worst_rank": 163,
+      "ncha_best_rank": 88,
       "ncha_total": 281
     },
     {
@@ -388,7 +388,7 @@
       "tp": 4,
       "pim": 0,
       "plus_minus": 3,
-      "ncha_worst_rank": 217,
+      "ncha_worst_rank": 218,
       "ncha_best_rank": 48,
       "ncha_total": 281
     }
