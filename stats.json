@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 19:38 UTC",
-  "ncha_total": 281,
+  "updated_at": "2027-01-02 05:32 UTC",
+  "ncha_total": 282,
   "players": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "pim": 0,
       "plus_minus": -11,
       "ncha_worst_rank": 2,
-      "ncha_best_rank": 278,
-      "ncha_total": 281
+      "ncha_best_rank": 279,
+      "ncha_total": 282
     },
     {
       "rank": 2,
@@ -25,8 +25,8 @@
       "pim": 0,
       "plus_minus": -11,
       "ncha_worst_rank": 2,
-      "ncha_best_rank": 278,
-      "ncha_total": 281
+      "ncha_best_rank": 279,
+      "ncha_total": 282
     },
     {
       "rank": 3,
@@ -38,8 +38,8 @@
       "pim": 0,
       "plus_minus": -7,
       "ncha_worst_rank": 12,
-      "ncha_best_rank": 266,
-      "ncha_total": 281
+      "ncha_best_rank": 267,
+      "ncha_total": 282
     },
     {
       "rank": 4,
@@ -51,8 +51,8 @@
       "pim": 0,
       "plus_minus": -7,
       "ncha_worst_rank": 12,
-      "ncha_best_rank": 266,
-      "ncha_total": 281
+      "ncha_best_rank": 267,
+      "ncha_total": 282
     },
     {
       "rank": 5,
@@ -65,7 +65,7 @@
       "plus_minus": -6,
       "ncha_worst_rank": 17,
       "ncha_best_rank": 261,
-      "ncha_total": 281
+      "ncha_total": 282
     },
     {
       "rank": 6,
@@ -78,7 +78,7 @@
       "plus_minus": -6,
       "ncha_worst_rank": 17,
       "ncha_best_rank": 261,
-      "ncha_total": 281
+      "ncha_total": 282
     },
     {
       "rank": 7,
@@ -89,9 +89,9 @@
       "tp": 3,
       "pim": 0,
       "plus_minus": -5,
-      "ncha_worst_rank": 22,
+      "ncha_worst_rank": 23,
       "ncha_best_rank": 255,
-      "ncha_total": 281
+      "ncha_total": 282
     },
     {
       "rank": 8,
@@ -102,9 +102,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -5,
-      "ncha_worst_rank": 22,
+      "ncha_worst_rank": 23,
       "ncha_best_rank": 255,
-      "ncha_total": 281
+      "ncha_total": 282
     },
     {
       "rank": 9,
@@ -115,9 +115,9 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": -4,
-      "ncha_worst_rank": 28,
-      "ncha_best_rank": 244,
-      "ncha_total": 281
+      "ncha_worst_rank": 29,
+      "ncha_best_rank": 245,
+      "ncha_total": 282
     },
     {
       "rank": 10,
@@ -128,9 +128,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -4,
-      "ncha_worst_rank": 28,
-      "ncha_best_rank": 244,
-      "ncha_total": 281
+      "ncha_worst_rank": 29,
+      "ncha_best_rank": 245,
+      "ncha_total": 282
     },
     {
       "rank": 11,
@@ -141,9 +141,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -4,
-      "ncha_worst_rank": 28,
-      "ncha_best_rank": 244,
-      "ncha_total": 281
+      "ncha_worst_rank": 29,
+      "ncha_best_rank": 245,
+      "ncha_total": 282
     },
     {
       "rank": 12,
@@ -154,9 +154,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -4,
-      "ncha_worst_rank": 28,
-      "ncha_best_rank": 244,
-      "ncha_total": 281
+      "ncha_worst_rank": 29,
+      "ncha_best_rank": 245,
+      "ncha_total": 282
     },
     {
       "rank": 13,
@@ -169,7 +169,7 @@
       "plus_minus": -3,
       "ncha_worst_rank": 39,
       "ncha_best_rank": 236,
-      "ncha_total": 281
+      "ncha_total": 282
     },
     {
       "rank": 14,
@@ -180,9 +180,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -2,
-      "ncha_worst_rank": 47,
-      "ncha_best_rank": 213,
-      "ncha_total": 281
+      "ncha_worst_rank": 48,
+      "ncha_best_rank": 215,
+      "ncha_total": 282
     },
     {
       "rank": 15,
@@ -193,9 +193,9 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
-      "ncha_best_rank": 190,
-      "ncha_total": 281
+      "ncha_worst_rank": 69,
+      "ncha_best_rank": 194,
+      "ncha_total": 282
     },
     {
       "rank": 16,
@@ -206,9 +206,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
-      "ncha_best_rank": 190,
-      "ncha_total": 281
+      "ncha_worst_rank": 69,
+      "ncha_best_rank": 194,
+      "ncha_total": 282
     },
     {
       "rank": 17,
@@ -219,9 +219,9 @@
       "tp": 2,
       "pim": 0,
       "plus_minus": -1,
-      "ncha_worst_rank": 70,
-      "ncha_best_rank": 190,
-      "ncha_total": 281
+      "ncha_worst_rank": 69,
+      "ncha_best_rank": 194,
+      "ncha_total": 282
     },
     {
       "rank": 18,
@@ -232,9 +232,9 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 19,
@@ -245,9 +245,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 20,
@@ -258,9 +258,9 @@
       "tp": 2,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 21,
@@ -271,9 +271,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 22,
@@ -284,9 +284,9 @@
       "tp": 4,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 23,
@@ -297,9 +297,9 @@
       "tp": 3,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 24,
@@ -310,9 +310,9 @@
       "tp": 4,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 25,
@@ -323,9 +323,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 26,
@@ -336,9 +336,9 @@
       "tp": 0,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 27,
@@ -349,9 +349,9 @@
       "tp": 1,
       "pim": 0,
       "plus_minus": 0,
-      "ncha_worst_rank": 93,
-      "ncha_best_rank": 120,
-      "ncha_total": 281
+      "ncha_worst_rank": 90,
+      "ncha_best_rank": 121,
+      "ncha_total": 282
     },
     {
       "rank": 28,
@@ -363,8 +363,8 @@
       "pim": 0,
       "plus_minus": 1,
       "ncha_worst_rank": 163,
-      "ncha_best_rank": 88,
-      "ncha_total": 281
+      "ncha_best_rank": 87,
+      "ncha_total": 282
     },
     {
       "rank": 29,
@@ -376,8 +376,8 @@
       "pim": 0,
       "plus_minus": 1,
       "ncha_worst_rank": 163,
-      "ncha_best_rank": 88,
-      "ncha_total": 281
+      "ncha_best_rank": 87,
+      "ncha_total": 282
     },
     {
       "rank": 30,
@@ -388,9 +388,9 @@
       "tp": 4,
       "pim": 0,
       "plus_minus": 3,
-      "ncha_worst_rank": 217,
-      "ncha_best_rank": 49,
-      "ncha_total": 281
+      "ncha_worst_rank": 218,
+      "ncha_best_rank": 47,
+      "ncha_total": 282
     }
   ]
 }
